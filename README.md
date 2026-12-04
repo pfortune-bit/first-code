@@ -1,2 +1,2 @@
 # first-code
-banking system
+number guessing game!
